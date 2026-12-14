@@ -9,7 +9,7 @@ source:
   sha256: 38044ee4f255578165a54eaeb089b67fb64f7f7c0ce5fa690cd47c9df10b263c
 
 build:
-  number: 1
+  number: 2
   skip: True  # [win or osx]
   run_exports:
     - {{ pin_subpackage('libglu', max_pin='x.x') }}
