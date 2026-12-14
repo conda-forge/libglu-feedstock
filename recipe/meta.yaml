@@ -23,7 +23,7 @@ requirements:
     - {{ compiler('cxx') }}
     - {{ compiler('c') }}
     - {{ stdlib('c') }}
-    - pkg-config
+    - pkgconf
     - ninja
     - meson
   host:
